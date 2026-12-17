@@ -164,6 +164,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Arnas <b>sode</b> augina tulpes.",
+          "Į kokį klausimą atsako paryškintas žodis? <b>Arnas</b> sode augina tulpes.",
+          "Į kokį klausimą atsako paryškintas žodis? Arnas sode augina <b>tulpes</b>."
+        ],
+        "options": [
+          [
+            "kur?",
+            "ką?",
+            "kas?"
+          ],
+          [
+            "kam?",
+            "ko?",
+            "kas?"
+          ],
+          [
+            "kuo?",
+            "ką?",
+            "kur?"
+          ]
+        ],
+        "answers": [
+          "kur?",
+          "kas?",
+          "ką?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Classroom objects",
@@ -443,6 +478,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Matau <b>___</b> ir peilį.",
+          "Kuris žodis tinka? Mama padėjo ant stalo <b>___</b>.",
+          "Kuris žodis tinka? Nilo upėje <b>___</b> krokodilas."
+        ],
+        "options": [
+          [
+            "šakutę",
+            "šakute",
+            "sakutę"
+          ],
+          [
+            "lėkstę",
+            "lėkštė",
+            "lėkštę"
+          ],
+          [
+            "plaukiojia",
+            "plaukioja",
+            "plaukioją"
+          ]
+        ],
+        "answers": [
+          "šakutę",
+          "lėkštę",
+          "plaukioja"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -741,6 +811,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Alkanas kaip …</b>",
+          "Baik palyginimą: <b>Darbšti kaip …</b>",
+          "Ar tai komplimentas, ar palyginimas? „Ji lengva kaip plunksna.“"
+        ],
+        "options": [
+          [
+            "vilkas",
+            "bitė",
+            "aguona"
+          ],
+          [
+            "jautis",
+            "žuvis",
+            "bitė"
+          ],
+          [
+            "Palyginimas",
+            "Komplimentas"
+          ]
+        ],
+        "answers": [
+          "vilkas",
+          "bitė",
+          "Palyginimas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -1143,6 +1247,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>Domas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Luknė</b> → …",
+          "Kuriame sakinyje kreipinys atskirtas kableliu teisingai?"
+        ],
+        "options": [
+          [
+            "Domai",
+            "Domas",
+            "Domą"
+          ],
+          [
+            "Luknė",
+            "Luknę",
+            "Lukne"
+          ],
+          [
+            "Oli radau tavo akinius.",
+            "Oli, radau tavo akinius.",
+            "Oli radau, tavo akinius."
+          ]
+        ],
+        "answers": [
+          "Domai",
+          "Lukne",
+          "Oli, radau tavo akinius."
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Colours",
@@ -1420,6 +1559,39 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis yra daikto pavadinimas (daiktavardis)?",
+          "Žodis <b>„laimė“</b>. Ar tai, ką jis pavadina, galima paliesti?",
+          "Kaip teisingai parašyti upės pavadinimą?"
+        ],
+        "options": [
+          [
+            "kamuolys",
+            "bėga",
+            "gražus"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ],
+          [
+            "Neris",
+            "neris"
+          ]
+        ],
+        "answers": [
+          "kamuolys",
+          "Negalima paliesti",
+          "Neris"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -1729,6 +1901,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Skelbimas: <i>„Mokyklos sporto šventė. Gegužės 20 d. 10 val. mokyklos stadione. Atsineškite sportinę aprangą ir vandens.“</i><br>Kur vyks šventė?",
+          "Tas pats skelbimas. Kelintą valandą ji prasidės?",
+          "Tas pats skelbimas. Ką reikia atsinešti?"
+        ],
+        "options": [
+          [
+            "Mokyklos stadione",
+            "Sporto salėje",
+            "Parke"
+          ],
+          [
+            "20 val.",
+            "12 val.",
+            "10 val."
+          ],
+          [
+            "Kamuolį ir lanką",
+            "Sportinę aprangą ir vandens",
+            "Knygą ir pieštuką"
+          ]
+        ],
+        "answers": [
+          "Mokyklos stadione",
+          "10 val.",
+          "Sportinę aprangą ir vandens"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -2134,6 +2341,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Močiutė davė <b>katinui</b> pieno.",
+          "Į kokį klausimą atsako paryškintas žodis? Močiutė davė katinui <b>pieno</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? <b>Raudona</b> kaip aguona."
+        ],
+        "options": [
+          [
+            "ko?",
+            "ką?",
+            "kam?"
+          ],
+          [
+            "kas?",
+            "ko?",
+            "kuo?"
+          ],
+          [
+            "kokia?",
+            "ką?",
+            "kas?"
+          ]
+        ],
+        "answers": [
+          "kam?",
+          "ko?",
+          "kokia?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Toys",
@@ -2413,6 +2655,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Muziejuje daug įvairių <b>___</b>.",
+          "Kuris žodis tinka? Mūsų namuose yra senovinis <b>___</b>.",
+          "Kuris žodis tinka? Valgau sriubą <b>___</b>."
+        ],
+        "options": [
+          [
+            "eksponatu",
+            "eksponatą",
+            "eksponatų"
+          ],
+          [
+            "laigrodis",
+            "laikrodis",
+            "laikrodys"
+          ],
+          [
+            "šaukštu",
+            "šaukštų",
+            "saukštu"
+          ]
+        ],
+        "answers": [
+          "eksponatų",
+          "laikrodis",
+          "šaukštu"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -2711,6 +2988,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Raudona kaip …</b>",
+          "Baik palyginimą: <b>Stiprus kaip …</b>",
+          "Ar tai komplimentas, ar palyginimas? „Tu puikus pagalbininkas!“"
+        ],
+        "options": [
+          [
+            "sniegas",
+            "anglis",
+            "aguona"
+          ],
+          [
+            "plunksna",
+            "jautis",
+            "pelė"
+          ],
+          [
+            "Palyginimas",
+            "Komplimentas"
+          ]
+        ],
+        "answers": [
+          "aguona",
+          "jautis",
+          "Komplimentas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -3105,6 +3416,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>nykštukas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Kalėdų Senelis</b> → …",
+          "Kuris žodis yra kreipinys? „Žvaigždute, radau tavo varpelį.“"
+        ],
+        "options": [
+          [
+            "nykštukas",
+            "nykštuką",
+            "nykštuke"
+          ],
+          [
+            "Kalėdų Senelį",
+            "Kalėdų Seneli",
+            "Kalėdų Senelis"
+          ],
+          [
+            "Žvaigždute",
+            "varpelį",
+            "radau"
+          ]
+        ],
+        "answers": [
+          "nykštuke",
+          "Kalėdų Seneli",
+          "Žvaigždute"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "School things",
@@ -3382,6 +3728,40 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis priešingos reikšmės žodžiui <b>„linksmas“</b> ir prasideda <b>ne-</b>?",
+          "Kuris žodis yra daikto pavadinimas (daiktavardis)?",
+          "Žodis <b>„dviratis“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "liūdnas",
+            "linksmesnis",
+            "nelinksmas"
+          ],
+          [
+            "mėlynas",
+            "pieštukas",
+            "piešia"
+          ],
+          [
+            "Negalima paliesti",
+            "Galima paliesti"
+          ]
+        ],
+        "answers": [
+          "nelinksmas",
+          "pieštukas",
+          "Galima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -3691,6 +4071,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasėti gėlę? Žingsniai sumaišyti: <i>Palaistyk. · Įdėk sėklą ir užberk žemėmis. · Įberk į vazoną žemių. · Padaryk žemėse duobutę.</i><br>Kuris žingsnis pirmas?",
+          "Kaip pasėti gėlę? Kuris žingsnis antras?",
+          "Kaip pasėti gėlę? Kuris žingsnis paskutinis?"
+        ],
+        "options": [
+          [
+            "Palaistyk.",
+            "Padaryk žemėse duobutę.",
+            "Įberk į vazoną žemių."
+          ],
+          [
+            "Palaistyk.",
+            "Padaryk žemėse duobutę.",
+            "Įdėk sėklą ir užberk žemėmis."
+          ],
+          [
+            "Palaistyk.",
+            "Įberk į vazoną žemių.",
+            "Įdėk sėklą ir užberk žemėmis."
+          ]
+        ],
+        "answers": [
+          "Įberk į vazoną žemių.",
+          "Padaryk žemėse duobutę.",
+          "Palaistyk."
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -4088,6 +4503,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Tėtis piešia <b>pieštuku</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Paukštis tupi <b>medyje</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Šuo <b>bėga</b> per kiemą."
+        ],
+        "options": [
+          [
+            "kam?",
+            "kuo?",
+            "ką?"
+          ],
+          [
+            "kur?",
+            "kas?",
+            "ko?"
+          ],
+          [
+            "kas?",
+            "kokia?",
+            "ką veikia?"
+          ]
+        ],
+        "answers": [
+          "kuo?",
+          "kur?",
+          "ką veikia?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Activities",
@@ -4367,6 +4817,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Vaikai žaidžia <b>___</b>.",
+          "Kuris žodis tinka? Paukščiai sutūpė ant medžio <b>___</b>.",
+          "Kuris žodis tinka? Padovanojau draugei <b>___</b>."
+        ],
+        "options": [
+          [
+            "kiemi",
+            "kieme",
+            "kiemę"
+          ],
+          [
+            "šakų",
+            "šaku",
+            "sakų"
+          ],
+          [
+            "gėle",
+            "gelę",
+            "gėlę"
+          ]
+        ],
+        "answers": [
+          "kieme",
+          "šakų",
+          "gėlę"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -4665,6 +5150,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Jaučiasi kaip žuvis …</b>",
+          "Ką reiškia posakis <b>„aukso vertas“</b>?",
+          "Ar tai komplimentas, ar palyginimas? „Tavo piešinys nuostabus!“"
+        ],
+        "options": [
+          [
+            "medyje",
+            "vandeny",
+            "ore"
+          ],
+          [
+            "labai vertingas, labai geras",
+            "pagamintas iš aukso",
+            "geltonos spalvos"
+          ],
+          [
+            "Komplimentas",
+            "Palyginimas"
+          ]
+        ],
+        "answers": [
+          "vandeny",
+          "labai vertingas, labai geras",
+          "Komplimentas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -5059,6 +5578,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>Karlas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>tėtis</b> → …",
+          "Kuriame sakinyje kreipinys atskirtas kableliu teisingai?"
+        ],
+        "options": [
+          [
+            "Karlą",
+            "Karlai",
+            "Karlas"
+          ],
+          [
+            "tėti",
+            "tėtis",
+            "tėtį"
+          ],
+          [
+            "Karlai ar nematei, mano kojinių?",
+            "Karlai ar nematei mano kojinių?",
+            "Karlai, ar nematei mano kojinių?"
+          ]
+        ],
+        "answers": [
+          "Karlai",
+          "tėti",
+          "Karlai, ar nematei mano kojinių?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Can / can’t actions",
@@ -5336,6 +5890,39 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip teisingai parašyti miesto pavadinimą?",
+          "Žodis <b>„atkaklumas“</b>. Ar tai, ką jis pavadina, galima paliesti?",
+          "Kuris žodis priešingos reikšmės žodžiui <b>„didelis“</b> ir prasideda <b>ne-</b>?"
+        ],
+        "options": [
+          [
+            "Kaunas",
+            "kaunas"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ],
+          [
+            "mažas",
+            "didžiulis",
+            "nedidelis"
+          ]
+        ],
+        "answers": [
+          "Kaunas",
+          "Negalima paliesti",
+          "nedidelis"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -5645,6 +6232,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Skelbimas: <i>„Bibliotekoje – skaitymų popietė! Kovo 3 d. 14 val. Vaikams knygą skaitys rašytoja. Visų lauks arbata ir sausainiai.“</i><br>Kur vyks popietė?",
+          "Tas pats skelbimas. Kas skaitys knygą?",
+          "Tas pats skelbimas. Kuo vaišins vaikus?"
+        ],
+        "options": [
+          [
+            "Kino teatre",
+            "Bibliotekoje",
+            "Muziejuje"
+          ],
+          [
+            "Rašytoja",
+            "Mokytoja",
+            "Mama"
+          ],
+          [
+            "Sultimis ir pyragu",
+            "Ledais",
+            "Arbata ir sausainiais"
+          ]
+        ],
+        "answers": [
+          "Bibliotekoje",
+          "Rašytoja",
+          "Arbata ir sausainiais"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -6042,6 +6664,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Vaikai stato <b>pilį</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Liepa padėkojo <b>mokytojai</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Ant stalo nėra <b>duonos</b>."
+        ],
+        "options": [
+          [
+            "ką?",
+            "kas?",
+            "kur?"
+          ],
+          [
+            "ką?",
+            "kuo?",
+            "kam?"
+          ],
+          [
+            "kam?",
+            "ko?",
+            "kas?"
+          ]
+        ],
+        "answers": [
+          "ką?",
+          "kam?",
+          "ko?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Animals",
@@ -6321,6 +6978,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Rytoj eisime į <b>___</b>.",
+          "Kuris žodis tinka? Žiemą prisninga daug <b>___</b>.",
+          "Kuris žodis tinka? Ant palangės stovi <b>___</b> vazonas."
+        ],
+        "options": [
+          [
+            "mišką",
+            "miška",
+            "miškų"
+          ],
+          [
+            "sniegio",
+            "snego",
+            "sniego"
+          ],
+          [
+            "zalias",
+            "žalias",
+            "žalęs"
+          ]
+        ],
+        "answers": [
+          "mišką",
+          "sniego",
+          "žalias"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -6619,6 +7311,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Baltas kaip …</b>",
+          "Baik palyginimą: <b>Gudrus kaip …</b>",
+          "Ką reiškia posakis <b>„nosį nukabinęs“</b>?"
+        ],
+        "options": [
+          [
+            "sniegas",
+            "anglis",
+            "aguona"
+          ],
+          [
+            "kiškis",
+            "jautis",
+            "lapė"
+          ],
+          [
+            "alkanas",
+            "liūdnas",
+            "linksmas"
+          ]
+        ],
+        "answers": [
+          "sniegas",
+          "lapė",
+          "liūdnas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -7013,6 +7740,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>draugas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Ugnė</b> → …",
+          "Kuris žodis yra kreipinys? „Ar padėsi man, sese?“"
+        ],
+        "options": [
+          [
+            "drauge",
+            "draugas",
+            "draugą"
+          ],
+          [
+            "Ugnė",
+            "Ugnę",
+            "Ugne"
+          ],
+          [
+            "padėsi",
+            "sese",
+            "man"
+          ]
+        ],
+        "answers": [
+          "drauge",
+          "Ugne",
+          "sese"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Nature",
@@ -7290,6 +8052,40 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis yra daikto pavadinimas (daiktavardis)?",
+          "Kuris žodis priešingos reikšmės žodžiui <b>„tvarkingas“</b> ir prasideda <b>ne-</b>?",
+          "Žodis <b>„draugystė“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "knyga",
+            "skaito",
+            "greitas"
+          ],
+          [
+            "tvarkingesnis",
+            "švarus",
+            "netvarkingas"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ]
+        ],
+        "answers": [
+          "knyga",
+          "netvarkingas",
+          "Negalima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -7599,6 +8395,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasigaminti arbatos? Žingsniai sumaišyti: <i>Išimk pakelį. · Užvirink vandenį. · Palauk kelias minutes. · Užpilk pakelį karštu vandeniu.</i><br>Kurį žingsnį reikia atlikti prieš užpilant pakelį vandeniu?",
+          "Kaip pasigaminti arbatos? Kas daroma iškart po to, kai užpili pakelį?",
+          "Kaip pasigaminti arbatos? Kuris žingsnis paskutinis?"
+        ],
+        "options": [
+          [
+            "Užvirink vandenį.",
+            "Išimk pakelį.",
+            "Palauk kelias minutes."
+          ],
+          [
+            "Užvirink vandenį.",
+            "Išimk pakelį.",
+            "Palauk kelias minutes."
+          ],
+          [
+            "Palauk kelias minutes.",
+            "Išimk pakelį.",
+            "Užvirink vandenį."
+          ]
+        ],
+        "answers": [
+          "Užvirink vandenį.",
+          "Palauk kelias minutes.",
+          "Išimk pakelį."
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -7996,6 +8827,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? <b>Linksmas</b> šuniukas vizgina uodegą.",
+          "Į kokį klausimą atsako paryškintas žodis? Brolis važiuoja <b>dviračiu</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Žuvys plaukia <b>vandenyje</b>."
+        ],
+        "options": [
+          [
+            "kokia?",
+            "kas?",
+            "koks?"
+          ],
+          [
+            "ką?",
+            "kuo?",
+            "kur?"
+          ],
+          [
+            "kur?",
+            "ko?",
+            "kuo?"
+          ]
+        ],
+        "answers": [
+          "koks?",
+          "kuo?",
+          "kur?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "There is / There are",
@@ -8275,6 +9141,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Katinas miega <b>___</b>.",
+          "Kuris žodis tinka? Turiu du <b>___</b>.",
+          "Kuris žodis tinka? Šiandien labai <b>___</b> diena."
+        ],
+        "options": [
+          [
+            "lovojė",
+            "lovoję",
+            "lovoje"
+          ],
+          [
+            "broliu",
+            "brolius",
+            "brolių"
+          ],
+          [
+            "graži",
+            "gražį",
+            "grąži"
+          ]
+        ],
+        "answers": [
+          "lovoje",
+          "brolius",
+          "graži"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -8573,6 +9474,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Tylus kaip …</b>",
+          "Baik palyginimą: <b>Bailus kaip …</b>",
+          "Ar tai komplimentas, ar palyginimas? „Jis greitas kaip vėjas.“"
+        ],
+        "options": [
+          [
+            "vilkas",
+            "jautis",
+            "pelė"
+          ],
+          [
+            "jautis",
+            "kiškis",
+            "liūtas"
+          ],
+          [
+            "Palyginimas",
+            "Komplimentas"
+          ]
+        ],
+        "answers": [
+          "pelė",
+          "kiškis",
+          "Palyginimas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -8975,6 +9910,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>mokytojas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Jurgis</b> → …",
+          "Kuriame sakinyje kreipinys atskirtas kableliu teisingai?"
+        ],
+        "options": [
+          [
+            "mokytojas",
+            "mokytoją",
+            "mokytojau"
+          ],
+          [
+            "Jurgį",
+            "Jurgi",
+            "Jurgis"
+          ],
+          [
+            "Ateik čia, Ugne!",
+            "Ateik čia Ugne!",
+            "Ateik, čia Ugne!"
+          ]
+        ],
+        "answers": [
+          "mokytojau",
+          "Jurgi",
+          "Ateik čia, Ugne!"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Mixed review",
@@ -9252,6 +10222,39 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip teisingai parašyti ežero pavadinimą?",
+          "Žodis <b>„kėdė“</b>. Ar tai, ką jis pavadina, galima paliesti?",
+          "Kuris žodis yra daikto pavadinimas (daiktavardis)?"
+        ],
+        "options": [
+          [
+            "Tauragnas",
+            "tauragnas"
+          ],
+          [
+            "Negalima paliesti",
+            "Galima paliesti"
+          ],
+          [
+            "obuolys",
+            "šokinėja",
+            "raudonas"
+          ]
+        ],
+        "answers": [
+          "Tauragnas",
+          "Galima paliesti",
+          "obuolys"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -9561,6 +10564,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Skelbimas: <i>„Dingo katinas! Pilkas, baltomis kojytėmis, vardu Pūkis. Paskutinį kartą matytas Liepų gatvėje.“</i><br>Kokios spalvos katinas?",
+          "Tas pats skelbimas. Koks katino vardas?",
+          "Tas pats skelbimas. Kur katinas matytas paskutinį kartą?"
+        ],
+        "options": [
+          [
+            "Juodas",
+            "Rudas",
+            "Pilkas"
+          ],
+          [
+            "Murkis",
+            "Pūkis",
+            "Rainius"
+          ],
+          [
+            "Liepų gatvėje",
+            "Parke",
+            "Prie mokyklos"
+          ]
+        ],
+        "answers": [
+          "Pilkas",
+          "Pūkis",
+          "Liepų gatvėje"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -9966,6 +11004,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? <b>Saulė</b> šildo žemę.",
+          "Į kokį klausimą atsako paryškintas žodis? Saulė šildo <b>žemę</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Mergaitė <b>dainuoja</b> dainą."
+        ],
+        "options": [
+          [
+            "kam?",
+            "kas?",
+            "ką?"
+          ],
+          [
+            "ką?",
+            "kas?",
+            "kur?"
+          ],
+          [
+            "ką?",
+            "kokia?",
+            "ką veikia?"
+          ]
+        ],
+        "answers": [
+          "kas?",
+          "ką?",
+          "ką veikia?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Food",
@@ -10245,6 +11318,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Vakare žiūrėjome <b>___</b>.",
+          "Kuris žodis tinka? Upėje plaukia daug <b>___</b>.",
+          "Kuris žodis tinka? Mano <b>___</b> vardas Domas."
+        ],
+        "options": [
+          [
+            "filmų",
+            "filmą",
+            "filma"
+          ],
+          [
+            "žuvų",
+            "žuvu",
+            "zuvų"
+          ],
+          [
+            "draugą",
+            "draugu",
+            "draugo"
+          ]
+        ],
+        "answers": [
+          "filmą",
+          "žuvų",
+          "draugo"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -10543,6 +11651,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Saldus kaip …</b>",
+          "Baik palyginimą: <b>Šaltas kaip …</b>",
+          "Ką reiškia posakis <b>„liežuvį prikando“</b>?"
+        ],
+        "options": [
+          [
+            "akmuo",
+            "medus",
+            "ledas"
+          ],
+          [
+            "ledas",
+            "medus",
+            "saulė"
+          ],
+          [
+            "susižeidė",
+            "pavalgė",
+            "nutilo"
+          ]
+        ],
+        "answers": [
+          "medus",
+          "ledas",
+          "nutilo"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -10937,6 +12080,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>brolis</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Paulius</b> → …",
+          "Kuris žodis yra kreipinys? „Labas rytas, senele!“"
+        ],
+        "options": [
+          [
+            "brolį",
+            "broli",
+            "brolis"
+          ],
+          [
+            "Pauliau",
+            "Paulius",
+            "Paulių"
+          ],
+          [
+            "rytas",
+            "labas",
+            "senele"
+          ]
+        ],
+        "answers": [
+          "broli",
+          "Pauliau",
+          "senele"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Family",
@@ -11214,6 +12392,39 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis priešingos reikšmės žodžiui <b>„drąsus“</b> ir prasideda <b>ne-</b>?",
+          "Kaip teisingai parašyti mergaitės vardą?",
+          "Žodis <b>„džiaugsmas“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "drąsesnis",
+            "nedrąsus",
+            "bailus"
+          ],
+          [
+            "Greta",
+            "greta"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ]
+        ],
+        "answers": [
+          "nedrąsus",
+          "Greta",
+          "Negalima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -11523,6 +12734,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasidaryti sumuštinį? Žingsniai sumaišyti: <i>Uždėk sūrio. · Paimk riekę duonos. · Papuošk agurko griežinėliu. · Užtepk sviesto.</i><br>Kuris žingsnis pirmas?",
+          "Kaip pasidaryti sumuštinį? Kas daroma iškart po sviesto užtepimo?",
+          "Kaip pasidaryti sumuštinį? Kuris žingsnis paskutinis?"
+        ],
+        "options": [
+          [
+            "Užtepk sviesto.",
+            "Paimk riekę duonos.",
+            "Uždėk sūrio."
+          ],
+          [
+            "Uždėk sūrio.",
+            "Paimk riekę duonos.",
+            "Papuošk agurko griežinėliu."
+          ],
+          [
+            "Uždėk sūrio.",
+            "Užtepk sviesto.",
+            "Papuošk agurko griežinėliu."
+          ]
+        ],
+        "answers": [
+          "Paimk riekę duonos.",
+          "Uždėk sūrio.",
+          "Papuošk agurko griežinėliu."
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -11928,6 +13174,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Sesė parašė laišką <b>draugei</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Dėžutėje nebeliko <b>saldainių</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? Gėlės žydi <b>pievoje</b>."
+        ],
+        "options": [
+          [
+            "kam?",
+            "ką?",
+            "kur?"
+          ],
+          [
+            "kas?",
+            "kuo?",
+            "ko?"
+          ],
+          [
+            "kam?",
+            "kur?",
+            "kas?"
+          ]
+        ],
+        "answers": [
+          "kam?",
+          "ko?",
+          "kur?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Body",
@@ -12207,6 +13488,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Močiutė iškepė <b>___</b> pyragą.",
+          "Kuris žodis tinka? Pelėda tupėjo ant <b>___</b> šakos.",
+          "Kuris žodis tinka? Ant stogo tupi <b>___</b>."
+        ],
+        "options": [
+          [
+            "skanų",
+            "skanu",
+            "skanį"
+          ],
+          [
+            "ažuolo",
+            "ąžuolą",
+            "ąžuolo"
+          ],
+          [
+            "zvirblis",
+            "žvirblis",
+            "žvirblys"
+          ]
+        ],
+        "answers": [
+          "skanų",
+          "ąžuolo",
+          "žvirblis"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -12505,6 +13821,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Juodas kaip …</b>",
+          "Baik palyginimą: <b>Panašūs kaip du vandens …</b>",
+          "Ar tai komplimentas, ar palyginimas? „Labai gražiai dainuoji!“"
+        ],
+        "options": [
+          [
+            "anglis",
+            "sniegas",
+            "pienas"
+          ],
+          [
+            "upeliai",
+            "ežerai",
+            "lašai"
+          ],
+          [
+            "Komplimentas",
+            "Palyginimas"
+          ]
+        ],
+        "answers": [
+          "anglis",
+          "lašai",
+          "Komplimentas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -12899,6 +14249,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>kiškis</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Tomas</b> → …",
+          "Kuriame sakinyje kreipinys atskirtas kableliu teisingai?"
+        ],
+        "options": [
+          [
+            "kiški",
+            "kiškis",
+            "kiškį"
+          ],
+          [
+            "Tomas",
+            "Tomą",
+            "Tomai"
+          ],
+          [
+            "Mama kur mano pirštinės?",
+            "Mama, kur mano pirštinės?",
+            "Mama kur, mano pirštinės?"
+          ]
+        ],
+        "answers": [
+          "kiški",
+          "Tomai",
+          "Mama, kur mano pirštinės?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Clothes",
@@ -13176,6 +14561,40 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis NĖRA daikto pavadinimas?",
+          "Kuris žodis priešingos reikšmės žodžiui <b>„aukštas“</b> ir prasideda <b>ne-</b>?",
+          "Žodis <b>„obuolys“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "bėga",
+            "medis",
+            "upė"
+          ],
+          [
+            "žemas",
+            "aukštesnis",
+            "neaukštas"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ]
+        ],
+        "answers": [
+          "bėga",
+          "neaukštas",
+          "Galima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -13485,6 +14904,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Skelbimas: <i>„Spektaklis „Drąsusis kiškis“. Šeštadienį 12 val. kultūros namuose. Bilietas – 3 eurai.“</i><br>Koks spektaklio pavadinimas?",
+          "Tas pats skelbimas. Kiek kainuoja bilietas?",
+          "Tas pats skelbimas. Kurią savaitės dieną vyks spektaklis?"
+        ],
+        "options": [
+          [
+            "„Drąsusis kiškis“",
+            "„Gudrioji lapė“",
+            "„Drąsusis vilkas“"
+          ],
+          [
+            "12 eurų",
+            "5 eurai",
+            "3 eurai"
+          ],
+          [
+            "Penktadienį",
+            "Šeštadienį",
+            "Sekmadienį"
+          ]
+        ],
+        "answers": [
+          "„Drąsusis kiškis“",
+          "3 eurai",
+          "Šeštadienį"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -13882,6 +15336,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Senelis kasa žemę <b>kastuvu</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? <b>Didelė</b> varna tupi ant tvoros.",
+          "Į kokį klausimą atsako paryškintas žodis? Vėjas linguoja <b>medžius</b>."
+        ],
+        "options": [
+          [
+            "ką?",
+            "kur?",
+            "kuo?"
+          ],
+          [
+            "kas?",
+            "kokia?",
+            "koks?"
+          ],
+          [
+            "ką?",
+            "kam?",
+            "ko?"
+          ]
+        ],
+        "answers": [
+          "kuo?",
+          "kokia?",
+          "ką?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "My room",
@@ -14161,6 +15650,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis tinka? Eglutę papuošėme <b>___</b> žaisliukais.",
+          "Kuris žodis tinka? Ryte išgėriau puodelį <b>___</b>.",
+          "Kuris žodis tinka? Šuo graužia <b>___</b>."
+        ],
+        "options": [
+          [
+            "blizgančais",
+            "blizgančių",
+            "blizgančiais"
+          ],
+          [
+            "arbatų",
+            "arbatos",
+            "arbatas"
+          ],
+          [
+            "kaulą",
+            "kaula",
+            "kaulų"
+          ]
+        ],
+        "answers": [
+          "blizgančiais",
+          "arbatos",
+          "kaulą"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -14459,6 +15983,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Kietas kaip …</b>",
+          "Ką reiškia posakis <b>„akis išpūtė“</b>?",
+          "Baik palyginimą: <b>Kalba kaip žirnius į sieną …</b>"
+        ],
+        "options": [
+          [
+            "pūkas",
+            "vata",
+            "akmuo"
+          ],
+          [
+            "užmigo",
+            "labai nustebo",
+            "labai pavargo"
+          ],
+          [
+            "beria",
+            "sėja",
+            "valgo"
+          ]
+        ],
+        "answers": [
+          "akmuo",
+          "labai nustebo",
+          "beria"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -14853,6 +16412,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>meškiukas</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Kajus</b> → …",
+          "Kuris žodis yra kreipinys? „Pasakyk, Rokai, kiek dabar valandų.“"
+        ],
+        "options": [
+          [
+            "meškiukas",
+            "meškiuką",
+            "meškiuke"
+          ],
+          [
+            "Kajų",
+            "Kajau",
+            "Kajus"
+          ],
+          [
+            "Rokai",
+            "valandų",
+            "pasakyk"
+          ]
+        ],
+        "answers": [
+          "meškiuke",
+          "Kajau",
+          "Rokai"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Weather",
@@ -15130,6 +16724,40 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris žodis atsako į klausimą kas?",
+          "Kuris žodis priešingos reikšmės žodžiui <b>„šaltas“</b> ir prasideda <b>ne-</b>?",
+          "Žodis <b>„drąsa“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "juokiasi",
+            "minkštas",
+            "katinas"
+          ],
+          [
+            "šaltesnis",
+            "nešaltas",
+            "šiltas"
+          ],
+          [
+            "Galima paliesti",
+            "Negalima paliesti"
+          ]
+        ],
+        "answers": [
+          "katinas",
+          "nešaltas",
+          "Negalima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -15439,6 +17067,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip susiruošti kuprinę rytojui? Žingsniai sumaišyti: <i>Užsek kuprinę. · Pažiūrėk pamokų tvarkaraštį. · Įsidėk reikalingus vadovėlius. · Išimk nereikalingas knygas.</i><br>Kuris žingsnis pirmas?",
+          "Kaip susiruošti kuprinę rytojui? Kuris žingsnis paskutinis?",
+          "Kaip susiruošti kuprinę rytojui? Ką darai prieš įsidėdamas reikalingus vadovėlius?"
+        ],
+        "options": [
+          [
+            "Užsek kuprinę.",
+            "Įsidėk reikalingus vadovėlius.",
+            "Pažiūrėk pamokų tvarkaraštį."
+          ],
+          [
+            "Pažiūrėk pamokų tvarkaraštį.",
+            "Užsek kuprinę.",
+            "Išimk nereikalingas knygas."
+          ],
+          [
+            "Išimk nereikalingas knygas.",
+            "Užsek kuprinę.",
+            "Nueik į mokyklą."
+          ]
+        ],
+        "answers": [
+          "Pažiūrėk pamokų tvarkaraštį.",
+          "Užsek kuprinę.",
+          "Išimk nereikalingas knygas."
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -15836,6 +17499,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: į kokį klausimą atsako žodis?",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Į kokį klausimą atsako paryškintas žodis? Kiškis slepiasi <b>krūmuose</b>.",
+          "Į kokį klausimą atsako paryškintas žodis? <b>Medžiui</b> reikia vandens.",
+          "Į kokį klausimą atsako paryškintas žodis? Medžiui reikia <b>vandens</b>."
+        ],
+        "options": [
+          [
+            "kuo?",
+            "kur?",
+            "ką?"
+          ],
+          [
+            "kam?",
+            "kas?",
+            "ko?"
+          ],
+          [
+            "kur?",
+            "ką?",
+            "ko?"
+          ]
+        ],
+        "answers": [
+          "kur?",
+          "kam?",
+          "ko?"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Daiktų pavadinimai atsako į kas? ko? kam? ką? kuo? kur?, ypatybės – į koks? kokia?, veiksmai – į ką veikia?"
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Farm animals",
@@ -16115,6 +17813,41 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: rašyba",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kuris linkėjimas parašytas teisingai?",
+          "Kuris linkėjimas parašytas teisingai?",
+          "Kuris linkėjimas parašytas teisingai?"
+        ],
+        "options": [
+          [
+            "Jaukių ir džiaugsmingu švenčių!",
+            "Jaukių ir džiaugsmingų švenčių!",
+            "Jaukiu ir džiaugsmingu švenčių!"
+          ],
+          [
+            "Ramybės, džiaugsmo ir stiprybės linkiu!",
+            "Ramybę, džiaugsmą ir stiprybę linkiu!",
+            "Ramybė, džiaugsmas ir stiprybė linkiu!"
+          ],
+          [
+            "Linksmos Kalėdos ir laimingi Naujųjų metų!",
+            "Linksmų Kalėdų ir laimingu Naujųjų metų!",
+            "Linksmų Kalėdų ir laimingų Naujųjų metų!"
+          ]
+        ],
+        "answers": [
+          "Jaukių ir džiaugsmingų švenčių!",
+          "Ramybės, džiaugsmo ir stiprybės linkiu!",
+          "Linksmų Kalėdų ir laimingų Naujųjų metų!"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Atkreipk dėmesį į nosines (ą, ę, į, ų), š/s ir ž/z. Pasitikrinamajame darbe Jorė parašė „plaukioją“ ir praleido š „lėkštėje“."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -16413,6 +18146,40 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: palyginimai ir posakiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Baik palyginimą: <b>Drąsus kaip …</b>",
+          "Apie kokį žmogų sakome, kad jis turi <b>„auksines rankas“</b>?",
+          "Ar tai komplimentas, ar palyginimas? „Sesė tyli kaip pelė.“"
+        ],
+        "options": [
+          [
+            "pelė",
+            "liūtas",
+            "kiškis"
+          ],
+          [
+            "kuris viską moka gražiai padaryti",
+            "kuris nešioja auksinius žiedus",
+            "kuris turi geltonas pirštines"
+          ],
+          [
+            "Palyginimas",
+            "Komplimentas"
+          ]
+        ],
+        "answers": [
+          "liūtas",
+          "kuris viską moka gražiai padaryti",
+          "Palyginimas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Palyginimas – kai sakome „kaip …“. Komplimentas – gražūs žodžiai kitam žmogui."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",
@@ -16815,6 +18582,41 @@
     ],
     "Antradienis": [
       {
+        "subject": "Lietuvių kalba: kreipiniai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip pasakysi, kai kreipiesi? <b>sesutė</b> → …",
+          "Kaip pasakysi, kai kreipiesi? <b>Dovydas</b> → …",
+          "Kuriame sakinyje kreipinys atskirtas kableliu teisingai?"
+        ],
+        "options": [
+          [
+            "sesutę",
+            "sesute",
+            "sesutė"
+          ],
+          [
+            "Dovydai",
+            "Dovydas",
+            "Dovydą"
+          ],
+          [
+            "Ačiū mokytojau, už pamoką!",
+            "Ačiū, mokytojau už pamoką!",
+            "Ačiū, mokytojau, už pamoką!"
+          ]
+        ],
+        "answers": [
+          "sesute",
+          "Dovydai",
+          "Ačiū, mokytojau, už pamoką!"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Kreipinys – žodis, kuriuo kreipiamės į ką nors. Jis atskiriamas kableliu (sakinio viduryje – dviem)."
+      },
+      {
         "subject": "Anglų kalba: Trumpas sakinys su pirmadienio žodžiais",
         "symbol": "🔤",
         "topic": "Daily actions",
@@ -17092,6 +18894,39 @@
       }
     ],
     "Ketvirtadienis": [
+      {
+        "subject": "Lietuvių kalba: daiktavardžiai",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Kaip teisingai parašyti upės pavadinimą?",
+          "Kuris žodis priešingos reikšmės žodžiui <b>„gražus“</b> ir prasideda <b>ne-</b>?",
+          "Žodis <b>„kantrybė“</b>. Ar tai, ką jis pavadina, galima paliesti?"
+        ],
+        "options": [
+          [
+            "Nemunas",
+            "nemunas"
+          ],
+          [
+            "negražus",
+            "bjaurus",
+            "gražesnis"
+          ],
+          [
+            "Negalima paliesti",
+            "Galima paliesti"
+          ]
+        ],
+        "answers": [
+          "Nemunas",
+          "negražus",
+          "Negalima paliesti"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tikriniai pavadinimai (vardai, miestai, upės, ežerai) rašomi didžiąja raide. Būna daiktų, kurių negalima paliesti: laimė, draugystė."
+      },
       {
         "subject": "Anglų kalba: Choose Lithuanian meaning of word",
         "symbol": "🔤",
@@ -17401,6 +19236,41 @@
       }
     ],
     "Šeštadienis": [
+      {
+        "subject": "Lietuvių kalba: skaitau ir suprantu",
+        "symbol": "📝",
+        "type": "multiple_choice",
+        "exact": true,
+        "prompts": [
+          "Skelbimas: <i>„Žiemos stovykla vaikams! Sausio 5–9 d. Trakuose. Lauks čiuožimas, rogutės ir žaidimai sniege. Registracija iki gruodžio 20 d.“</i><br>Kur vyks stovykla?",
+          "Tas pats skelbimas. Iki kada reikia užsiregistruoti?",
+          "Tas pats skelbimas. Kuri pramoga paminėta skelbime?"
+        ],
+        "options": [
+          [
+            "Palangoje",
+            "Trakuose",
+            "Kaune"
+          ],
+          [
+            "Iki gruodžio 20 d.",
+            "Iki sausio 5 d.",
+            "Iki sausio 9 d."
+          ],
+          [
+            "Plaukimas",
+            "Važinėjimas dviračiais",
+            "Čiuožimas"
+          ]
+        ],
+        "answers": [
+          "Trakuose",
+          "Iki gruodžio 20 d.",
+          "Čiuožimas"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Tegul atsakymą suranda tekste ir parodo pirštu."
+      },
       {
         "subject": "Anglų kalba: Choose grammar word",
         "symbol": "🔤",

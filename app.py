@@ -1316,7 +1316,11 @@ def render_daily_lessons(classrooms, child_name: str, show_answers: bool, settin
                         show_correct_answer(correct, show_answers)
                         answer = render_option_buttons(options, correct, key, max_attempts=max_attempts) if options else ""
                     if answer:
-                        ok = check_answer(answer, correct)
+                        if sec.get("exact"):
+                            # Lithuanian tasks: ą/a, š/s etc. must not be treated as equal.
+                            ok = str(answer).strip() == str(correct).strip()
+                        else:
+                            ok = check_answer(answer, correct)
                         if options != ["<", ">", "="]:
                             show_feedback(ok)
                         score += int(ok)
