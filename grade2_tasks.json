@@ -121,6 +121,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek kraštinių turi kampas?"
+        ],
+        "options": [
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "1",
+            "2",
+            "3"
+          ]
+        ],
+        "answers": [
+          "kampas",
+          "viršūnė",
+          "2"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"160\" height=\"131\" viewBox=\"0 0 160 131\"><rect width=\"160\" height=\"131\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 52 111.9 A 32 32 0 0 0 40.6 87.4\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"20\" y1=\"111.9\" x2=\"140\" y2=\"111.9\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"111.9\" x2=\"97.1\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"111.9\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"158\" height=\"158\" viewBox=\"0 0 158 158\"><rect width=\"158\" height=\"158\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 51.5 132.6 A 32 32 0 0 0 25.6 106.7\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"138.2\" x2=\"138.2\" y2=\"117.3\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"138.2\" x2=\"40.8\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"138.2\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -381,6 +420,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (kvadratas)?",
+          "Kiek simetrijos ašių turi ši figūra (trikampis)?"
+        ],
+        "answers": [
+          "4",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"45,25 175,25 175,155 45,155\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,15 160,165 60,165\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -659,6 +718,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "3",
+          "6"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"92\" height=\"56\" viewBox=\"0 0 92 56\"><rect width=\"92\" height=\"56\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"56\" viewBox=\"0 0 128 56\"><rect width=\"128\" height=\"56\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -1024,6 +1103,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Ne",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"20,45 200,45 200,135 20,135\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"20,45 200,45 200,135 20,135\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"37\" x2=\"216\" y2=\"143\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"45,25 175,25 175,155 45,155\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"24\" y1=\"4\" x2=\"196\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -1284,6 +1399,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Laužtę sudaro 3 atkarpos: 3 cm, 5 cm ir 4 cm. Koks laužtės ilgis (cm)?",
+          "Kvadrato kraštinė 6 cm. Koks visų kraštinių ilgis (cm)?",
+          "Taisyklingojo penkiakampio visų kraštinių ilgis lygus 35 cm. Kokio ilgio viena kraštinė (cm)?"
+        ],
+        "answers": [
+          "12",
+          "24",
+          "7"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -1562,6 +1695,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kvadratas yra stačiakampis.",
+          "Kampas turi dvi viršūnes.",
+          "Trikampis turi 3 kampus, 3 viršūnes ir 3 kraštines."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Teisinga",
+          "Klaidinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -1927,6 +2091,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek viršūnių turi kampas?"
+        ],
+        "options": [
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "1",
+            "2",
+            "3"
+          ]
+        ],
+        "answers": [
+          "kraštinė",
+          "kampas",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"152\" height=\"158\" viewBox=\"0 0 152 158\"><rect width=\"152\" height=\"158\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 50.1 127.2 A 32 32 0 0 0 25.6 106.7\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"138.2\" x2=\"132.8\" y2=\"97.1\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"138.2\" x2=\"40.8\" y2=\"20\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"138.2\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"143\" height=\"160\" viewBox=\"0 0 143 160\"><rect width=\"143\" height=\"160\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 123.9 108 A 32 32 0 0 0 96.2 124\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"123.9\" y1=\"140\" x2=\"123.9\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"123.9\" y1=\"140\" x2=\"20\" y2=\"80\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"123.9\" cy=\"140\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -2187,6 +2390,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (stačiakampis)?",
+          "Kiek simetrijos ašių turi ši figūra (lygiakraštis trikampis)?"
+        ],
+        "answers": [
+          "2",
+          "3"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"20,45 200,45 200,135 20,135\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,20 183.6,147.5 36.4,147.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -2465,6 +2688,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "9",
+          "5"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"92\" height=\"92\" viewBox=\"0 0 92 92\"><rect width=\"92\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"92\" height=\"92\" viewBox=\"0 0 92 92\"><rect width=\"92\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -2822,6 +3065,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Ne",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,20 183.6,147.5 36.4,147.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,20 183.6,147.5 36.4,147.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"105\" x2=\"216\" y2=\"105\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"70,35 150,35 200,145 20,145\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -3082,6 +3361,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Laužtę sudaro 4 atkarpos: 2 cm, 6 cm, 3 cm ir 5 cm. Koks laužtės ilgis (cm)?",
+          "Stačiakampio ilgis 7 cm, plotis 3 cm. Koks visų kraštinių ilgis (cm)?",
+          "Turi 1 m vielos. Ar užteks išlankstyti kvadratą, kurio kraštinė 30 cm? Atsakyk: taip arba ne."
+        ],
+        "answers": [
+          "16",
+          "20",
+          "ne"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -3360,6 +3657,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Stačiakampio įstrižainė yra jo simetrijos ašis.",
+          "Kampas turi dvi kraštines.",
+          "Tiesė turi du galus."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Klaidinga",
+          "Teisinga",
+          "Klaidinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -3717,6 +4045,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kaip vadinamas taškas, iš kurio išeina abi kampo kraštinės?"
+        ],
+        "options": [
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ]
+        ],
+        "answers": [
+          "viršūnė",
+          "kraštinė",
+          "viršūnė"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"152\" height=\"160\" viewBox=\"0 0 152 160\"><rect width=\"152\" height=\"160\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 102.7 30.9 A 32 32 0 0 0 132.8 52\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"132.8\" y1=\"20\" x2=\"20\" y2=\"61\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"132.8\" y1=\"20\" x2=\"132.8\" y2=\"140\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"132.8\" cy=\"20\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"143\" height=\"191\" viewBox=\"0 0 143 191\"><rect width=\"143\" height=\"191\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 47.7 127.9 A 32 32 0 0 0 40.6 87.4\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"111.9\" x2=\"123.9\" y2=\"171.9\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"111.9\" x2=\"97.1\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"111.9\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -3977,6 +4344,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (taisyklingas šešiakampis)?",
+          "Kiek simetrijos ašių turi ši figūra (lygiagretainis)?"
+        ],
+        "answers": [
+          "6",
+          "0"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"188,90 149,157.5 71,157.5 32,90 71,22.5 149,22.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"55,40 205,40 165,140 15,140\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -4255,6 +4642,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "10",
+          "12"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"164\" height=\"56\" viewBox=\"0 0 164 56\"><rect width=\"164\" height=\"56\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"164\" height=\"92\" viewBox=\"0 0 164 92\"><rect width=\"164\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"118\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -4612,6 +5019,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Ne",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"188,90 149,157.5 71,157.5 32,90 71,22.5 149,22.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"216\" y1=\"90\" x2=\"4\" y2=\"90\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"55,40 205,40 165,140 15,140\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 175,90 110,170 45,90\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -4872,6 +5315,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Lygiakraščio trikampio kraštinė 9 cm. Koks visų kraštinių ilgis (cm)?",
+          "Taisyklingojo šešiakampio visų kraštinių ilgis lygus 42 cm. Kokio ilgio viena kraštinė (cm)?",
+          "Laužtės ilgis 20 cm. Ji sudaryta iš 3 atkarpų. Žinomos atkarpos: 6 cm, 8 cm. Kokio ilgio paskutinė atkarpa (cm)?"
+        ],
+        "answers": [
+          "27",
+          "7",
+          "6"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -5150,6 +5611,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Taisyklingojo daugiakampio visos kraštinės lygios.",
+          "Atkarpa turi du galus.",
+          "Apskritimas turi 4 kampus."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Teisinga",
+          "Teisinga",
+          "Klaidinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -5507,6 +5999,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Ką žymi lankelis tarp dviejų kraštinių?"
+        ],
+        "options": [
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "viršūnę",
+            "kampą",
+            "atkarpą"
+          ]
+        ],
+        "answers": [
+          "kampas",
+          "kraštinė",
+          "kampą"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"155\" height=\"131\" viewBox=\"0 0 155 131\"><rect width=\"155\" height=\"131\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 108.2 64 A 32 32 0 0 0 105 88.3\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"135.9\" y1=\"80\" x2=\"32\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"135.9\" y1=\"80\" x2=\"20\" y2=\"111.1\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"135.9\" cy=\"80\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"223\" height=\"124\" viewBox=\"0 0 223 124\"><rect width=\"223\" height=\"124\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 140.9 82.2 A 32 32 0 0 0 92.1 86.5\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"118.3\" y1=\"104.9\" x2=\"203.2\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"118.3\" y1=\"104.9\" x2=\"20\" y2=\"36\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"118.3\" cy=\"104.9\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -5767,6 +6298,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (rombas)?",
+          "Kiek simetrijos ašių turi ši figūra (rodyklė)?"
+        ],
+        "answers": [
+          "2",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 175,90 110,170 45,90\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 180,80 140,80 140,170 80,170 80,80 40,80\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -6045,6 +6596,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "8",
+          "18"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"92\" viewBox=\"0 0 128 92\"><rect width=\"128\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"92\" viewBox=\"0 0 128 92\"><rect width=\"128\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -6402,6 +6973,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Ne",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"20,45 200,45 200,135 20,135\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"90\" x2=\"216\" y2=\"90\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"70,35 150,35 200,145 20,145\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"33.4\" y1=\"4\" x2=\"216\" y2=\"158.5\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"45,25 175,25 175,155 45,155\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -6662,6 +7269,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Laužtę sudaro 4 atkarpos: 12 cm, 9 cm, 15 cm ir 4 cm. Koks laužtės ilgis (cm)?",
+          "Kvadrato visų kraštinių ilgis lygus 36 cm. Kokio ilgio viena kraštinė (cm)?",
+          "Turi 1 m vielos. Ar užteks išlankstyti kvadratą, kurio kraštinė 25 cm? Atsakyk: taip arba ne."
+        ],
+        "answers": [
+          "40",
+          "9",
+          "taip"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -6940,6 +7565,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Taisyklingojo daugiakampio visi kampai lygūs.",
+          "Šešiakampis turi 5 kraštines.",
+          "Kvadratas turi 4 simetrijos ašis."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Teisinga",
+          "Klaidinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -7297,6 +7953,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek kampų turi trikampis?"
+        ],
+        "options": [
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "2",
+            "3",
+            "4"
+          ]
+        ],
+        "answers": [
+          "viršūnė",
+          "kampas",
+          "3"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"203\" height=\"143\" viewBox=\"0 0 203 143\"><rect width=\"203\" height=\"143\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 64 47.7 A 32 32 0 0 0 107.7 36\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"80\" y1=\"20\" x2=\"20\" y2=\"123.9\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"20\" x2=\"183.9\" y2=\"80\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"20\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"159\" height=\"143\" viewBox=\"0 0 159 143\"><rect width=\"159\" height=\"143\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 36 47.7 A 32 32 0 0 0 51.9 22.8\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"20\" y1=\"20\" x2=\"80\" y2=\"123.9\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"139.5\" y2=\"30.5\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"20\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -7557,6 +8252,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (taisyklingas penkiakampis)?",
+          "Kiek simetrijos ašių turi ši figūra (trikampis)?"
+        ],
+        "answers": [
+          "5",
+          "0"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,15 186.1,70.3 157,159.7 63,159.7 33.9,70.3\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"30,30 30,150 200,150\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -7835,6 +8550,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "15",
+          "15"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"56\" viewBox=\"0 0 200 56\"><rect width=\"200\" height=\"56\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"154\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -8200,6 +8935,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Ne",
+          "Taip",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"55,40 205,40 165,140 15,140\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"15.4\" y1=\"4\" x2=\"204.6\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,15 186.1,70.3 157,159.7 63,159.7 33.9,70.3\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 165,60 110,170 55,60\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -8460,6 +9231,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Stačiakampio ilgis 12 cm, plotis 5 cm. Koks visų kraštinių ilgis (cm)?",
+          "Iš 1 m vielos išlankstė kvadratą, kurio kraštinė 15 cm. Kiek centimetrų vielos liko?",
+          "Taisyklingojo aštuonkampio visų kraštinių ilgis lygus 48 cm. Kokio ilgio viena kraštinė (cm)?"
+        ],
+        "answers": [
+          "34",
+          "40",
+          "6"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -8738,6 +9527,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Lygiakraštis trikampis turi 2 simetrijos ašis.",
+          "Penkiakampis turi 5 viršūnes.",
+          "Stačiakampis visada yra kvadratas."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Klaidinga",
+          "Teisinga",
+          "Klaidinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -9103,6 +9923,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek viršūnių turi keturkampis?"
+        ],
+        "options": [
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "3",
+            "4",
+            "5"
+          ]
+        ],
+        "answers": [
+          "kraštinė",
+          "viršūnė",
+          "4"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"117\" height=\"235\" viewBox=\"0 0 117 235\"><rect width=\"117\" height=\"235\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 81.1 96.2 A 32 32 0 0 0 76.6 148.4\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"97.1\" y1=\"123.9\" x2=\"37.1\" y2=\"20\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"97.1\" y1=\"123.9\" x2=\"20\" y2=\"215.8\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"97.1\" cy=\"123.9\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"152\" height=\"143\" viewBox=\"0 0 152 143\"><rect width=\"152\" height=\"143\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 36 47.7 A 32 32 0 0 0 50.1 30.9\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"20\" x2=\"80\" y2=\"123.9\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"132.8\" y2=\"61\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"20\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -9363,6 +10222,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (trapecija)?",
+          "Kiek simetrijos ašių turi ši figūra (kryžius)?"
+        ],
+        "answers": [
+          "1",
+          "4"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"70,35 150,35 200,145 20,145\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"85,15 135,15 135,65 185,65 185,115 135,115 135,165 85,165 85,115 35,115 35,65 85,65\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -9641,6 +10520,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "11",
+          "12"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"92\" viewBox=\"0 0 128 92\"><rect width=\"128\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -9998,6 +10897,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Ne",
+          "Ne"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"188,90 149,157.5 71,157.5 32,90 71,22.5 149,22.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"216\" y1=\"151.2\" x2=\"4\" y2=\"28.8\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"65,15 155,15 155,165 65,165\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"161.6\" y1=\"4\" x2=\"58.4\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,15 160,165 60,165\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -10258,6 +11193,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Laužtę sudaro 5 atkarpos: 14 cm, 7 cm, 9 cm, 11 cm ir 6 cm. Koks laužtės ilgis (cm)?",
+          "Kvadrato kraštinė 13 cm. Koks visų kraštinių ilgis (cm)?",
+          "Turi 2 m vielos. Ar užteks išlankstyti kvadratą, kurio kraštinė 45 cm? Atsakyk: taip arba ne."
+        ],
+        "answers": [
+          "47",
+          "52",
+          "taip"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -10536,6 +11489,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Trikampis visada yra taisyklingasis daugiakampis.",
+          "Taisyklingasis keturkampis yra kvadratas.",
+          "Laužtės ilgis yra visų jos atkarpų ilgių suma."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Klaidinga",
+          "Teisinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -10901,6 +11885,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek kampų turi penkiakampis?"
+        ],
+        "options": [
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "4",
+            "5",
+            "6"
+          ]
+        ],
+        "answers": [
+          "kampas",
+          "kraštinė",
+          "5"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"256\" height=\"100\" viewBox=\"0 0 256 100\"><rect width=\"256\" height=\"100\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 160.5 64 A 32 32 0 0 0 102.7 69.1\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"132.8\" y1=\"80\" x2=\"236.7\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"132.8\" y1=\"80\" x2=\"20\" y2=\"39\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"132.8\" cy=\"80\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"160\" height=\"143\" viewBox=\"0 0 160 143\"><rect width=\"160\" height=\"143\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 108 20 A 32 32 0 0 0 124 47.7\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"140\" y1=\"20\" x2=\"20\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"20\" x2=\"80\" y2=\"123.9\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"20\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -11161,6 +12184,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (taisyklingas aštuonkampis)?",
+          "Kiek simetrijos ašių turi ši figūra (aitvaras)?"
+        ],
+        "answers": [
+          "8",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"140.6,16.1 183.9,59.4 183.9,120.6 140.6,163.9 79.4,163.9 36.1,120.6 36.1,59.4 79.4,16.1\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 165,60 110,170 55,60\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -11439,6 +12482,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "8",
+          "10"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"92\" height=\"128\" viewBox=\"0 0 92 128\"><rect width=\"92\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"92\" viewBox=\"0 0 128 92\"><rect width=\"128\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -11796,6 +12859,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Ne",
+          "Taip",
+          "Taip"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 175,90 110,170 45,90\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"179.9\" y1=\"4\" x2=\"40.1\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"45,25 175,25 175,155 45,155\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"90\" x2=\"216\" y2=\"90\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 180,80 140,80 140,170 80,170 80,80 40,80\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"4\" x2=\"110\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -12056,6 +13155,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Laužtės ilgis 50 cm. Ji sudaryta iš 4 atkarpų. Žinomos atkarpos: 12 cm, 17 cm, 9 cm. Kokio ilgio paskutinė atkarpa (cm)?",
+          "Taisyklingojo šešiakampio visų kraštinių ilgis lygus 54 cm. Kokio ilgio viena kraštinė (cm)?",
+          "Stačiakampio ilgis 15 cm, plotis 8 cm. Koks visų kraštinių ilgis (cm)?"
+        ],
+        "answers": [
+          "12",
+          "9",
+          "46"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -12334,6 +13451,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kiekvienas keturkampis yra stačiakampis.",
+          "Kiekvienas daugiakampis turi tiek pat kampų, kiek kraštinių.",
+          "Taisyklingasis šešiakampis turi 6 simetrijos ašis."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Klaidinga",
+          "Teisinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -12691,6 +13839,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kiek kraštinių turi šešiakampis?"
+        ],
+        "options": [
+          [
+            "viršūnė",
+            "kraštinė",
+            "kampas"
+          ],
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "5",
+            "6",
+            "7"
+          ]
+        ],
+        "answers": [
+          "viršūnė",
+          "kraštinė",
+          "6"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"110\" height=\"159\" viewBox=\"0 0 110 159\"><rect width=\"110\" height=\"159\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 46.5 111.8 A 32 32 0 0 0 27.7 107.7\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"30.5\" y1=\"139.5\" x2=\"90.5\" y2=\"35.6\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30.5\" y1=\"139.5\" x2=\"20\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"30.5\" cy=\"139.5\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"143\" height=\"220\" viewBox=\"0 0 143 220\"><rect width=\"143\" height=\"220\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 20 112 A 32 32 0 0 0 47.7 64\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"80\" x2=\"20\" y2=\"200\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"80\" x2=\"123.9\" y2=\"20\" stroke=\"#e0453a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"80\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -12951,6 +14138,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (stačiakampis)?",
+          "Kiek simetrijos ašių turi ši figūra (trikampis)?"
+        ],
+        "answers": [
+          "2",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"65,15 155,15 155,165 65,165\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,50 205,150 15,150\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -13229,6 +14436,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "9",
+          "30"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"164\" height=\"92\" viewBox=\"0 0 164 92\"><rect width=\"164\" height=\"92\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -13586,6 +14813,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Ne",
+          "Taip",
+          "Ne"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 180,80 140,80 140,170 80,170 80,80 40,80\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"95.7\" x2=\"216\" y2=\"95.7\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"140.6,16.1 183.9,59.4 183.9,120.6 140.6,163.9 79.4,163.9 36.1,120.6 36.1,59.4 79.4,16.1\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"145.6\" y1=\"4\" x2=\"74.4\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"30,30 30,150 200,150\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"168.4\" x2=\"216\" y2=\"18.7\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -13846,6 +15109,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Iš 2 m vielos išlankstė lygiakraštį trikampį, kurio kraštinė 40 cm. Kiek centimetrų vielos liko?",
+          "Lygiakraščio trikampio kraštinė 23 cm. Koks visų kraštinių ilgis (cm)?",
+          "Taisyklingojo penkiakampio visų kraštinių ilgis lygus 85 cm. Kokio ilgio viena kraštinė (cm)?"
+        ],
+        "answers": [
+          "80",
+          "69",
+          "17"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -14124,6 +15405,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Atvirosios laužtės galai nesujungti.",
+          "Uždaroji laužtė turi du laisvus galus.",
+          "Stačiakampis, kuris nėra kvadratas, turi 2 simetrijos ašis."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Teisinga",
+          "Klaidinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
@@ -14481,6 +15793,45 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kampo dalys",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kas pažymėta raudona spalva?",
+          "Kas pažymėta raudona spalva?",
+          "Kampo kraštinės yra..."
+        ],
+        "options": [
+          [
+            "kraštinė",
+            "kampas",
+            "viršūnė"
+          ],
+          [
+            "kampas",
+            "viršūnė",
+            "kraštinė"
+          ],
+          [
+            "taškai",
+            "tiesios linijos",
+            "lankai"
+          ]
+        ],
+        "answers": [
+          "kampas",
+          "viršūnė",
+          "tiesios linijos"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"159\" height=\"158\" viewBox=\"0 0 159 158\"><rect width=\"159\" height=\"158\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 134 106.7 A 32 32 0 0 0 107.7 135.4\" fill=\"none\" stroke=\"#e0453a\" stroke-width=\"4\"/><line x1=\"139.5\" y1=\"138.2\" x2=\"118.7\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"139.5\" y1=\"138.2\" x2=\"20\" y2=\"127.7\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"139.5\" cy=\"138.2\" r=\"3.5\" fill=\"#243042\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"143\" height=\"208\" viewBox=\"0 0 143 208\"><rect width=\"143\" height=\"208\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M 47.7 144.8 A 32 32 0 0 0 33.5 99.8\" fill=\"none\" stroke=\"#8993a4\" stroke-width=\"2\"/><line x1=\"20\" y1=\"128.8\" x2=\"123.9\" y2=\"188.8\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"128.8\" x2=\"70.7\" y2=\"20\" stroke=\"#243042\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"128.8\" r=\"7\" fill=\"#e0453a\"/></svg>",
+          ""
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Lankelis žymi kampą, taškas – viršūnę, tiesios linijos – kraštines. Pasitikrinamajame darbe šią užduotį Jorė sumaišė."
       }
     ],
     "Antradienis": [
@@ -14741,6 +16092,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – simetrijos ašys",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek simetrijos ašių turi ši figūra (rombas)?",
+          "Kiek simetrijos ašių turi ši figūra (namelis)?"
+        ],
+        "answers": [
+          "2",
+          "1"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"20,90 110,40 200,90 110,140\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,15 175,75 175,165 45,165 45,75\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Ašis dalija figūrą į dvi dalis, kurios sulenkus sutampa. Stačiakampio įstrižainė NĖRA ašis. Galima nusipiešti ant popieriaus ir sulenkti."
       }
     ],
     "Ketvirtadienis": [
@@ -15019,6 +16390,26 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – kiek stačiakampių?",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)",
+          "Kiek stačiakampių matai brėžinyje? (Kvadratai irgi skaičiuojami.)"
+        ],
+        "answers": [
+          "36",
+          "21"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"12\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"10\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"46\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"82\" width=\"36\" height=\"36\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"2.5\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Skaičiuok tvarkingai: po 1 langelį, po 2, po 3... ir tuos, kurie sudaryti iš kelių eilių. Kvadratas irgi yra stačiakampis."
       }
     ],
     "Šeštadienis": [
@@ -15384,6 +16775,42 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ar tai simetrijos ašis?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?",
+          "Ar raudona punktyrinė linija yra simetrijos ašis?"
+        ],
+        "options": [
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ],
+          [
+            "Taip",
+            "Ne"
+          ]
+        ],
+        "answers": [
+          "Taip",
+          "Taip",
+          "Ne"
+        ],
+        "figures": [
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"85,15 135,15 135,65 185,65 185,115 135,115 135,165 85,165 85,115 35,115 35,65 85,65\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"196\" y1=\"4\" x2=\"24\" y2=\"176\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,20 183.6,147.5 36.4,147.5\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"216\" y1=\"166.2\" x2=\"4\" y2=\"43.8\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>",
+          "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"180\" viewBox=\"0 0 220 180\"><rect width=\"220\" height=\"180\" rx=\"12\" fill=\"#ffffff\"/><polygon points=\"110,10 165,60 110,170 55,60\" fill=\"#eef5ff\" stroke=\"#243042\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"4\" y1=\"75\" x2=\"216\" y2=\"75\" stroke=\"#e0453a\" stroke-width=\"3\" stroke-dasharray=\"9 6\" stroke-linecap=\"round\"/></svg>"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Paklausk: jei sulenktume per šią liniją, ar dalys sutaptų?"
       }
     ],
     "Antradienis": [
@@ -15644,6 +17071,24 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – ilgiai ir kraštinės",
+        "symbol": "📐",
+        "type": "text",
+        "check": true,
+        "prompts": [
+          "Turi 1 m vielos. Ar užteks išlankstyti stačiakampį, kurio ilgis 30 cm, o plotis 25 cm? Atsakyk: taip arba ne.",
+          "Laužtę sudaro 4 atkarpos: 25 cm, 18 cm, 32 cm ir 15 cm. Koks laužtės ilgis (cm)?",
+          "Stačiakampio visų kraštinių ilgis 30 cm. Jo ilgis 9 cm. Koks jo plotis (cm)?"
+        ],
+        "answers": [
+          "ne",
+          "90",
+          "6"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Visų kraštinių ilgis = visų kraštinių suma. Taisyklingosios figūros visos kraštinės lygios."
       }
     ],
     "Ketvirtadienis": [
@@ -15922,6 +17367,37 @@
         ],
         "difficulty": "normal",
         "notes_for_parent": "Patikrink: ko klausia uždavinys? Ar atsakei į klausimą?"
+      },
+      {
+        "subject": "Matematika: geometrija – teisinga ar klaidinga?",
+        "symbol": "📐",
+        "type": "multiple_choice",
+        "prompts": [
+          "Kampo viršūnė yra taškas, iš kurio išeina abi kampo kraštinės.",
+          "Iš 1 m vielos galima išlankstyti kvadratą, kurio kraštinė 30 cm.",
+          "Taisyklingasis penkiakampis turi 5 simetrijos ašis."
+        ],
+        "options": [
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ],
+          [
+            "Teisinga",
+            "Klaidinga"
+          ]
+        ],
+        "answers": [
+          "Teisinga",
+          "Klaidinga",
+          "Teisinga"
+        ],
+        "difficulty": "normal",
+        "notes_for_parent": "Jei atsakymas klaidingas – paprašyk paaiškinti, kodėl."
       }
     ],
     "Šeštadienis": [
