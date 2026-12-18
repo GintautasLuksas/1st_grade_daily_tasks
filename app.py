@@ -1311,11 +1311,16 @@ def render_daily_lessons(classrooms, child_name: str, show_answers: bool, settin
                         show_correct_answer(correct, show_answers)
                         answer = render_comparison_buttons(prompt, correct, key, max_attempts=max_attempts)
                     else:
+                        render_prompt_figure(sec, i)
                         st.markdown(f'<div class="question">{prompt}</div>', unsafe_allow_html=True)
                         show_correct_answer(correct, show_answers)
                         answer = render_option_buttons(options, correct, key, max_attempts=max_attempts) if options else ""
                     if answer:
-                        ok = check_answer(answer, correct)
+                        if sec.get("exact"):
+                            # Lithuanian tasks: ą/a, š/s etc. must not be treated as equal.
+                            ok = str(answer).strip() == str(correct).strip()
+                        else:
+                            ok = check_answer(answer, correct)
                         if options != ["<", ">", "="]:
                             show_feedback(ok)
                         score += int(ok)
@@ -1342,6 +1347,7 @@ def render_daily_lessons(classrooms, child_name: str, show_answers: bool, settin
                     else:
                         parent = st.container()
                     with parent:
+                        render_prompt_figure(sec, i)
                         st.markdown(f'<div class="question">{prompt}</div>', unsafe_allow_html=True)
                         correct = sec.get("answers", [""])[i] if i < len(sec.get("answers", [])) else "Laisvas atsakymas"
                         key = f"tx_{week}_{day}_{s_idx}_{i}"
@@ -1564,6 +1570,17 @@ def render_missing_parts_inputs(correct, key):
                 part_results.append(False)
 
     return ", ".join(part.strip() for part in answer_parts), part_results
+
+
+def render_prompt_figure(sec, index: int):
+    """Show an optional SVG picture for one prompt (sec["figures"][index])."""
+    figures = sec.get("figures") or []
+    if index >= len(figures) or not figures[index]:
+        return
+    svg = str(figures[index])
+    match = re.search(r'height="(\d+)"', svg)
+    height = int(match.group(1)) + 16 if match else 220
+    components.html(f'<div style="text-align:center;padding:.2rem 0;">{svg}</div>', height=height)
 
 
 def render_option_buttons(options, correct, key, max_attempts=2, labels=None):
